@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Student Task Manager</h1>
+            <p>Organize your studies, one task at a time.</p>
+        </header>
+
+        <!-- Dashboard -->
+
+        <section class="dashboard">
+
+            <div class="stat-card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+        </section>
+
+        <!-- Add Task Form -->
+
+        <section class="task-form">
+
+            <h2>Add New Task</h2>
+
+            <form id="taskForm">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter your task..."
+                    required
+                >
+
+                <select id="subjectInput" required>
+                    <option value="">Select Subject</option>
+                    <option value="DBMS">DBMS</option>
+                    <option value="DSA">DSA</option>
+                    <option value="OS">Operating Systems</option>
+                    <option value="Java">Java</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <input
+                    type="date"
+                    id="deadlineInput"
+                    required
+                >
+
+                <button type="submit">Add Task</button>
+
+            </form>
+
+        </section>
+
+        <!-- Task List -->
+
+        <section class="task-section">
+
+            <h2>My Tasks</h2>
+
+            <div id="taskList"></div>
+
+            <p id="emptyMessage">No tasks yet. Add your first task!</p>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
