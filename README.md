@@ -125,7 +125,7 @@ Open `frontend/index.html` using the VS Code Live Server extension.
 - Task search and filtering.
 - Task priority levels.
 - Deadline reminders.
-- Deployment and online access.
+
 
 ## 👩‍💻 Author
 
